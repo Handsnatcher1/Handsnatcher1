@@ -16,8 +16,8 @@ jobs:
       - uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
-          filename: metrics.svg
-          committer_message: "Update metrics.svg [Skip GitHub Action]"
+          filename: metrics-kodama.svg
+          committer_message: "Update metrics-kodama.svg [Skip GitHub Action]"
           config_timezone: Pacific/Auckland
           config_display: columns
           base: header, metadata

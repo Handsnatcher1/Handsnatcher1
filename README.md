@@ -8,7 +8,7 @@
 
 <img src="assets/divider.svg" alt="" width="100%">
 
-<img src="metrics.svg" alt="GitHub metrics dashboard" width="100%">
+<img src="metrics-kodama.svg" alt="GitHub metrics dashboard" width="100%">
 
 <img src="assets/divider.svg" alt="" width="100%">
 
