@@ -21,7 +21,7 @@ jobs:
           config_timezone: Pacific/Auckland
           config_display: columns
           base: header, metadata
-          plugin_isocalendar: yes
+          # plugin_isocalendar: yes
           # Turn these on only after the token has the repo scope
           # plugin_habits: yes
           # plugin_languages: yes
