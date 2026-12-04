@@ -42,11 +42,8 @@ text{font-family:SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace;}
 <line x1="945.6" y1="150.1" x2="920.3" y2="132.8" stroke="#4fe3ee" stroke-width="2.4"/>
 <line x1="925.3" y1="165.2" x2="940.7" y2="191.9" stroke="#4fe3ee" stroke-width="2.4"/>
 <line x1="914.5" y1="173.3" x2="929.9" y2="146.7" stroke="#4fe3ee" stroke-width="2.4"/>
-<text x="64" y="92" font-size="17" fill="#4fe3ee">handsnatcher1@kodama:~$ whoami</text>
-<text x="62" y="170" font-size="66" font-weight="700" fill="#ffdde3">Handsnatcher1</text>
-<rect x="64" y="188" width="150" height="4" fill="#ff2d55"/>
-<rect x="222" y="188" width="14" height="4" fill="#4fe3ee" class="blink"/>
-<text x="64" y="236" font-size="22" fill="#a8707c">Game dev student. Engines, tools and local AI.</text>
-<text x="64" y="272" font-size="16" fill="#a3173f">C++  /  Unreal  /  Unity  /  Python</text>
-<rect x="64" y="288" width="12" height="3" fill="#4fe3ee" class="blink"/>
+<text x="64" y="118" font-size="17" fill="#4fe3ee">handsnatcher1@kodama:~$ whoami</text>
+<text x="62" y="196" font-size="66" font-weight="700" fill="#ffdde3">Handsnatcher1</text>
+<rect x="64" y="214" width="150" height="4" fill="#ff2d55"/>
+<rect x="222" y="214" width="14" height="4" fill="#4fe3ee" class="blink"/>
 </svg>
