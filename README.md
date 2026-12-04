@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Handsnatcher1" width="100%">
+<img src="assets/banner.svg?v=2" alt="Handsnatcher1" width="100%">
 
 <img src="assets/divider.svg" alt="" width="100%">
 
