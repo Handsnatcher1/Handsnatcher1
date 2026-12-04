@@ -22,17 +22,27 @@ jobs:
           config_display: columns
           base: header, metadata
           plugin_isocalendar: yes
-          plugin_habits: yes
-          plugin_languages: yes
+          # Turn these on only after the token has the repo scope
+          # plugin_habits: yes
+          # plugin_languages: yes
           plugins_errors_fatal: no
           extras_css: |
-            :root {
-              --color-canvas-default: #07050a !important;
-              --color-canvas-subtle: #0e0910 !important;
-              --color-fg-default: #ffdde3 !important;
-              --color-fg-muted: #a8707c !important;
-              --color-border-default: #6b1130 !important;
-              --color-accent-fg: #4fe3ee !important;
+            .items-wrapper {
+              background-color: #07050a !important;
+              background-image: radial-gradient(rgba(163,23,63,0.45) 1.1px, transparent 1.3px) !important;
+              background-size: 22px 22px !important;
+              color: #ffdde3 !important;
+              border: 2px solid #6b1130 !important;
+              border-radius: 14px !important;
+              padding: 14px 18px 6px !important;
+              box-sizing: border-box !important;
             }
-            body, .items-wrapper { background: #07050a !important; color: #ffdde3 !important; }
-            h1, h2, h3, a { color: #4fe3ee !important; }
+            h1 { color: #ffdde3 !important; }
+            h2, h3 { color: #4fe3ee !important; }
+            .field svg { fill: #ff2d55 !important; }
+            footer { color: #a8707c !important; }
+            [fill="#ebedf0"] { fill: #26101a !important; }
+            [fill="#9be9a8"] { fill: #6b1130 !important; }
+            [fill="#40c463"] { fill: #a3173f !important; }
+            [fill="#30a14e"] { fill: #ff2d55 !important; }
+            [fill="#216e39"] { fill: #ff7a8c !important; }
